@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T14:20Z",
+ "generated": "2026-12-23T14:50Z",
  "from": "2021-09-08",
  "to": "2026-12-23",
  "snapshots": 1768,
@@ -1450,6 +1450,21 @@
      "added": [
       "Fech"
      ]
+    },
+    {
+     "date": "2026-12-23",
+     "type": "tieRemoved",
+     "time": 15960,
+     "players": [
+      {
+       "name": "Anonymous 4",
+       "link": "https://youtu.be/ZPJK3hvVeLM"
+      }
+     ],
+     "dropped": [
+      "Fech",
+      "ink"
+     ]
     }
    ],
    "historyVideo": [
@@ -1502,6 +1517,21 @@
      ],
      "added": [
       "Fech"
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "type": "tieRemoved",
+     "time": 15960,
+     "players": [
+      {
+       "name": "Anonymous 4",
+       "link": "https://youtu.be/ZPJK3hvVeLM"
+      }
+     ],
+     "dropped": [
+      "Fech",
+      "ink"
      ]
     }
    ]
