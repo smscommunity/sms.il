@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T15:50Z",
+ "generated": "2026-12-23T16:40Z",
  "from": "2021-09-08",
  "to": "2026-12-23",
  "snapshots": 1768,
@@ -7838,6 +7838,23 @@
      "dropped": [
       "Jer"
      ]
+    },
+    {
+     "date": "2026-12-23",
+     "type": "removed",
+     "time": 40830,
+     "players": [
+      {
+       "name": "Jer",
+       "link": "https://youtu.be/gIrxtrRow4s"
+      }
+     ],
+     "added": [
+      "Jer"
+     ],
+     "dropped": [
+      "froidtofu"
+     ]
     }
    ],
    "historyVideo": [
@@ -7878,6 +7895,23 @@
      ],
      "dropped": [
       "Jer"
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "type": "removed",
+     "time": 40830,
+     "players": [
+      {
+       "name": "Jer",
+       "link": "https://youtu.be/gIrxtrRow4s"
+      }
+     ],
+     "added": [
+      "Jer"
+     ],
+     "dropped": [
+      "froidtofu"
      ]
     }
    ]
