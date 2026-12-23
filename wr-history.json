@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T15:10Z",
+ "generated": "2026-12-23T15:20Z",
  "from": "2021-09-08",
  "to": "2026-12-23",
  "snapshots": 1768,
@@ -4278,6 +4278,28 @@
       "Weegee",
       "frededish"
      ]
+    },
+    {
+     "date": "2026-12-23",
+     "type": "removed",
+     "time": 15000,
+     "players": [
+      {
+       "name": "Snide",
+       "link": null
+      },
+      {
+       "name": "Weegee",
+       "link": "https://clips.twitch.tv/TameArbitraryBurritoYouDontSay"
+      }
+     ],
+     "added": [
+      "Snide",
+      "Weegee"
+     ],
+     "dropped": [
+      "ink"
+     ]
     }
    ],
    "historyVideo": [
@@ -4372,6 +4394,23 @@
       "Despin",
       "Weegee",
       "frededish"
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "type": "removed",
+     "time": 15000,
+     "players": [
+      {
+       "name": "Weegee",
+       "link": "https://clips.twitch.tv/TameArbitraryBurritoYouDontSay"
+      }
+     ],
+     "added": [
+      "Weegee"
+     ],
+     "dropped": [
+      "ink"
      ]
     }
    ]
