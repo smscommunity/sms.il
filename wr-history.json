@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T21:30Z",
+ "generated": "2026-12-23T22:40Z",
  "from": "2021-09-08",
  "to": "2026-12-23",
  "snapshots": 1768,
@@ -16563,6 +16563,24 @@
      "dropped": [
       "TheCeddyWithin"
      ]
+    },
+    {
+     "date": "2026-12-23",
+     "type": "tie",
+     "time": 23200,
+     "players": [
+      {
+       "name": "Jcool114",
+       "link": null
+      },
+      {
+       "name": "Warspyking",
+       "link": "https://youtu.be/PsJ4sRDdF14"
+      }
+     ],
+     "added": [
+      "Warspyking"
+     ]
     }
    ],
    "historyVideo": [
@@ -16703,6 +16721,21 @@
      ],
      "dropped": [
       "Jcool114"
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "type": "wr",
+     "time": 23200,
+     "players": [
+      {
+       "name": "Warspyking",
+       "link": "https://youtu.be/PsJ4sRDdF14"
+      }
+     ],
+     "dropped": [
+      "TheCeddyWithin",
+      "akane"
      ]
     }
    ]
