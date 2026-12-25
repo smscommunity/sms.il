@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T04:50Z",
+ "generated": "2026-12-25T18:30Z",
  "from": "2021-09-08",
  "to": "2026-12-25",
  "snapshots": 1768,
@@ -3676,6 +3676,17 @@
        "link": "https://youtu.be/aD6IcNYgPXU"
       }
      ]
+    },
+    {
+     "date": "2026-12-25",
+     "type": "wr",
+     "time": 51480,
+     "players": [
+      {
+       "name": "Lotfy",
+       "link": "https://youtu.be/V00DwB9iD3k"
+      }
+     ]
     }
    ],
    "historyVideo": [
@@ -3846,6 +3857,17 @@
       {
        "name": "Lotfy",
        "link": "https://youtu.be/aD6IcNYgPXU"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "type": "wr",
+     "time": 51480,
+     "players": [
+      {
+       "name": "Lotfy",
+       "link": "https://youtu.be/V00DwB9iD3k"
       }
      ]
     }
