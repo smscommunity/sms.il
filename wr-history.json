@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T04:20Z",
+ "generated": "2026-12-25T04:50Z",
  "from": "2021-09-08",
  "to": "2026-12-25",
  "snapshots": 1768,
@@ -3665,6 +3665,17 @@
      "dropped": [
       "Basten"
      ]
+    },
+    {
+     "date": "2026-12-25",
+     "type": "wr",
+     "time": 51580,
+     "players": [
+      {
+       "name": "Lotfy",
+       "link": "https://youtu.be/aD6IcNYgPXU"
+      }
+     ]
     }
    ],
    "historyVideo": [
@@ -3825,6 +3836,17 @@
      ],
      "dropped": [
       "Basten"
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "type": "wr",
+     "time": 51580,
+     "players": [
+      {
+       "name": "Lotfy",
+       "link": "https://youtu.be/aD6IcNYgPXU"
+      }
      ]
     }
    ]
